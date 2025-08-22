@@ -227,3 +227,10 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+doc_events = {
+    "Letter of Credit": {
+        "on_submit": "tradesmart.bpmapi.lcapi.lc_api_submit"
+    },
+}
+
+website_route_rules = [{'from_route': '/tradesmart_frontend/<path:app_path>', 'to_route': 'tradesmart_frontend'},]

@@ -1,0 +1,15 @@
+{
+  "name": "tradesmart",
+  "version": "1.0.0",
+  "description": "Finalizing the document",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd tradesmart_frontend && yarn install",
+    "dev": "cd tradesmart_frontend && yarn dev",
+    "build": "cd tradesmart_frontend && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

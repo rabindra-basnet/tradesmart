@@ -1,0 +1,238 @@
+.lc-issuance-container {
+  max-width: 90%;
+  margin: auto;
+}
+
+/* h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+} */
+
+/* .apply-reuse-btn-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+} */
+
+/* .apply-button {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.apply-button:hover {
+  background-color: #0056b3;
+} */
+
+/* .tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+} */
+
+/* .active-tab {
+  background-color: #007bff;
+  color: white;
+} */
+
+/* Reuse table Overlay Design */
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal Content */
+.modal-content {
+  background: #fff;
+  margin: 2rem auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 70%;
+  /* Ensures responsiveness */
+  /* max-width: 800px; */
+  /* Maximum width */
+  max-height: calc(100vh - 4rem);
+  /* Prevents exceeding screen height */
+  /* overflow: hidden; */
+  /* Ensures contained content */
+  position: relative;
+  z-index: 1001;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  /* Allows table to scroll independently */
+}
+
+/* Close Button */
+.close-modal-button {
+  position: absolute;
+  top: -10px;
+  /* Adjust for close button position */
+  right: -10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background: #007bff;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  z-index: 1002;
+}
+
+.close-modal-button:hover {
+  background-color: #0056b3;
+}
+
+/* Reuse Table Container */
+.reuse-table-container {
+  width: 100%;
+  flex: 1;
+  /* Ensures it takes up remaining space */
+  overflow-y: auto;
+  /* Scrollable content if it overflows */
+
+  /* Adds spacing below */
+}
+
+/* LC Table */
+.table-container {
+  width: 100%;
+  overflow-x: auto; /* Allow horizontal scroll if content overflows */
+}
+
+.lc-table {
+  margin: 2rem auto;
+  width: 100%; /* Ensure table occupies full width of its container */
+  border-collapse: collapse; /* Remove gaps between cells */
+  border-radius: 10px; /* Rounded corners */
+  background: linear-gradient(to right, #ffffff, #f3f3f3);
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  table-layout: fixed; /* Ensure equal column widths */
+}
+
+.lc-table th,
+.lc-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border: 1px solid #ddd; /* Thin border for rows and columns */
+  word-wrap: break-word; /* Break long text into new lines */
+  overflow: hidden; /* Prevent overflow from breaking layout */
+  text-overflow: ellipsis; /* Show "..." for overflowing text */
+}
+
+.lc-table th {
+  background: #adebff; /* Light blue header background */
+  color: #333; /* Darker text color */
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.lc-table tr:nth-child(even) {
+  background-color: #fafafa; /* Light gray background for alternate rows */
+}
+
+.lc-table tr:nth-child(odd) {
+  background-color: #ffffff; /* White background for alternate rows */
+}
+
+.lc-table tr:hover {
+  background: linear-gradient(to right, #e3f2fd, #ffffff); /* Subtle hover effect */
+  cursor: pointer;
+}
+
+.lc-table td {
+  font-size: 14px;
+  text-align: left; /* Ensure text is left-aligned */
+}
+
+.lc-table button.edit-button {
+  background-color: #ffffff; /* White background */
+  color: #007bbf; /* Slightly darker blue text */
+  border: 2px solid #adebff; /* Border color */
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.lc-table button.edit-button:hover {
+  background-color: #f0faff; /* Light blue background on hover */
+  color: #005a8c; /* Darker text on hover */
+  border-color: #81d7ff; /* Slightly darker border on hover */
+}
+
+
+
+
+/* General styling for the tab container */
+.tabs button {
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  border: 2px solid #007bbf;
+  /* Blue border for primary color */
+  background-color: #ffffff;
+  /* White background for inactive tabs */
+  color: #007bbf;
+  /* Blue text for inactive tabs */
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Styling for the active tab */
+.tabs .active-tab {
+  background-color: #007bbf;
+  /* Blue background for active tab */
+  color: #ffffff;
+  /* White text for active tab */
+  /* border-color: #005a8c; */
+  /* Darker blue border for active tab */
+}
+
+/* Hover effect for tabs */
+.tabs button:hover {
+  background-color: #e6f4ff;
+  /* Light blue background on hover */
+  color: #005a8c;
+  /* Darker blue text on hover */
+  border-color: #005a8c;
+  /* Darker blue border on hover */
+}
+
+/* Optional: Styling for focused state for accessibility */
+.tabs button:focus {
+  outline: 3px solid #81d7ff;
+  /* Light blue outline for focus */
+}

@@ -1,0 +1,26 @@
+/* EditDialog.css */
+.edit-dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    overflow: auto;
+    /* Allow scrolling */
+}
+
+.dialog-content {
+    background: white;
+    border-radius: 8px;
+    min-width: 90%;
+    max-width: 95%;
+    max-height: 90vh;
+    /* Limit the height */
+    overflow-y: auto;
+    /* Allow vertical scrolling */
+}

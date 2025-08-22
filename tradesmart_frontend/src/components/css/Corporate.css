@@ -1,0 +1,199 @@
+.corporate-container {
+  max-width: 90%;
+  margin: auto;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 24px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.add-button {
+  display: block;
+  margin: 20px 0px;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #007bff;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #0056b3;
+}
+
+/* Table styles */
+/* .corporate-table {
+  min-width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  border-radius: 2rem;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.corporate-table th,
+.corporate-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.corporate-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.corporate-table tr:hover {
+  background-color: #f1f1f1;
+} */
+
+
+/* Fancy Table Styles */
+.corporate-table {
+  min-width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  border-collapse: separate;
+  /* Allows spacing between borders */
+  border-spacing: 0;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #ffffff, #f3f3f3);
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.corporate-table th,
+.corporate-table td {
+  padding: 10px 20px;
+  text-align: left;
+  border: 1px solid #ddd;
+  /* Thin border for rows and columns */
+}
+
+.corporate-table th {
+  text-align: center;
+  padding: 16px 20px;
+  background: #adebff;
+  /* Light blue header background */
+  color: #333;
+  /* Darker text color */
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.corporate-table tr:nth-child(even) {
+  background-color: #fafafa;
+  /* Light gray background for alternate rows */
+}
+
+.corporate-table tr:nth-child(odd) {
+  background-color: #ffffff;
+  /* White background for alternate rows */
+}
+
+.corporate-table tr:hover {
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  /* Subtle hover effect */
+  cursor: pointer;
+}
+
+.corporate-table td {
+  font-size: 14px;
+}
+
+.corporate-table button.edit-button {
+  background-color: #ffffff;
+  /* White background */
+  color: #007bbf;
+  /* Slightly darker blue text */
+  border: 2px solid #adebff;
+  /* Border color */
+  padding: 0 3rem;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.button-table-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.corporate-table button.edit-button:hover {
+  background-color: #f0faff;
+  /* Light blue background on hover */
+  color: #005a8c;
+  /* Darker text on hover */
+  border-color: #81d7ff;
+  /* Slightly darker border on hover */
+}
+
+.corporate-table p {
+  color: #888;
+  font-size: 14px;
+  margin: 0;
+}
+
+
+
+
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .corporate-table {
+    width: 90%;
+  }
+
+  .corporate-table th,
+  .corporate-table td {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .add-button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+}
+
+.status-button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.status-button.active {
+  background-color: #28a745;
+  /* Green for active */
+  color: white;
+}
+
+.status-button.inactive {
+  background-color: #dc3545;
+  /* Red for inactive */
+  color: white;
+}
